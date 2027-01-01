@@ -54,7 +54,7 @@ jobs:
       # installs v2, which is what .golangci.yml is written against. The v1 line
       # cannot read that config at all, so this is the version that matters and
       # the golangci-lint version itself is left at the action's default.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
 
   test:
     name: Tests and coverage gate
